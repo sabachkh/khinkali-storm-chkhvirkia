@@ -1,8 +1,9 @@
 import { Player } from './player.js';
 import { TYPES, spawnItem, advanceItem, drawItem } from './items.js';
-import { UI } from './ui.js';
+import { LeaderboardUI } from './ui.js';
+import { api } from './api.js';
 
-const ui = new UI();
+const ui = new LeaderboardUI(api);
 const canvas = document.getElementById('canvas');
 const ctx = canvas.getContext('2d');
 const W = canvas.width, H = canvas.height;

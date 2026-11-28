@@ -1,0 +1,10 @@
+{
+  "name": "khinkali-leaderboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persistent leaderboard API for Khinkali Storm",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "express": "4.21.2" },
+  "engines": { "node": ">=20" }
+}

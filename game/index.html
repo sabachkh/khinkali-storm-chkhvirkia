@@ -11,7 +11,7 @@
   <main class="shell">
     <header class="masthead">
       <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><div><span class="eyebrow">KHINKALI STORM / ARCADE</span><div class="brand-name">ხინკლის ქარიშხალი</div></div></div>
-      <div class="header-right"><span class="edition">TBILISI • 01</span></div>
+      <div class="header-right"><span class="edition">TBILISI • 01</span><span id="service-status" class="status" hidden></span></div>
     </header>
     <div class="layout">
       <section class="stage" aria-label="თამაში">
@@ -37,6 +37,7 @@
             <button type="submit" class="primary">თამაში <span aria-hidden="true">→</span></button>
           </form>
           <div class="personal"><span>პირადი რეკორდი</span><strong id="personal-best">0</strong></div>
+          <section id="menu-leaderboard" class="ranking" hidden aria-label="საუკეთესო შედეგები"></section>
         </section>
         <section id="play" class="screen play" hidden>
           <div class="hud"><div><span>ქულა / SCORE</span><strong id="score">0</strong></div><div><span>სიცოცხლე / LIVES</span><strong id="lives" class="hearts" aria-live="polite">♥ ♥ ♥</strong></div><div><span>დონე / LEVEL</span><strong id="level">1</strong></div></div>
@@ -47,6 +48,7 @@
         <section id="over" class="screen over" hidden>
           <p class="kicker">ROUND COMPLETE</p><div class="over-mark" aria-hidden="true">✦</div><h2>თამაში დასრულდა</h2><p class="intro">შენი შედეგი</p><strong id="final-score" class="final-score">0</strong><p id="record-message" class="record-message"></p>
           <button id="restart" class="primary" type="button">თავიდან თამაში <span>→</span></button><button id="back-menu" class="secondary" type="button">მთავარი მენიუ</button>
+          <p id="submission-message" role="status" hidden></p><section id="over-leaderboard" class="ranking" hidden aria-label="საუკეთესო შედეგები"></section>
         </section>
         <div class="stage-bottom"><span>MADE FOR THE LOVE OF KHINKALI</span><span>✦</span></div>
       </section>
