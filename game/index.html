@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b18">
+  <title>ხინკლის ქარიშხალი | Khinkali Storm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><div><span class="eyebrow">KHINKALI STORM / ARCADE</span><div class="brand-name">ხინკლის ქარიშხალი</div></div></div>
+      <div class="header-right"><span class="edition">TBILISI • 01</span></div>
+    </header>
+    <div class="layout">
+      <section class="stage" aria-label="თამაში">
+        <div class="stage-top"><span>01 / THE CATCH</span><span>↑ FROM THE KITCHEN</span></div>
+        <section id="menu" class="screen menu">
+          <div class="menu-art" aria-hidden="true">
+            <svg viewBox="0 0 320 190" role="presentation">
+              <defs><linearGradient id="dough" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#fff3ce"/><stop offset="1" stop-color="#c8a36b"/></linearGradient><radialGradient id="plate"><stop stop-color="#e6d5a4"/><stop offset=".68" stop-color="#f5e6b9"/><stop offset="1" stop-color="#8e6f48"/></radialGradient></defs>
+              <circle cx="160" cy="94" r="78" fill="none" stroke="#b88b4d" stroke-opacity=".42" stroke-dasharray="2 7"/><circle cx="160" cy="94" r="62" fill="#b88b4d" opacity=".09"/>
+              <ellipse cx="160" cy="148" rx="96" ry="23" fill="#000" opacity=".32"/><ellipse cx="160" cy="139" rx="86" ry="20" fill="url(#plate)" stroke="#f9e5b1"/><ellipse cx="160" cy="138" rx="62" ry="11" fill="#70563d" opacity=".42"/>
+              <path d="M151 42 Q160 35 169 42 L172 61 C183 76 222 99 213 124 Q200 148 160 149 Q120 148 107 124 C98 99 137 76 148 61Z" fill="url(#dough)" stroke="#9a713e" stroke-width="2"/>
+              <g fill="none" stroke="#a47c4b" stroke-width="3" stroke-linecap="round" opacity=".65"><path d="M155 61 Q125 96 129 126"/><path d="M159 63 Q145 102 148 136"/><path d="M162 63 Q174 102 172 136"/><path d="M166 61 Q195 96 191 126"/></g>
+              <path d="M151 42 Q160 35 169 42 L171 56 Q160 62 149 56Z" fill="#f6dfac" stroke="#9a713e" stroke-width="1.5"/>
+              <g fill="#e5ad54"><path d="M52 58 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/><path d="M260 34 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3Z"/></g><path d="M244 117 Q270 81 282 94 Q289 111 244 117Z" fill="#d65c43"/><path d="M280 94 Q285 82 290 85" fill="none" stroke="#8fae74" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="kicker">THE GEORGIAN KITCHEN CHALLENGE</p>
+          <h1>ხინკლის<br><em>ქარიშხალი</em></h1>
+          <p class="intro">დაიჭირე ხინკალი, აარიდე თავი წიწაკას და მოხსენი რეკორდი.</p>
+          <form id="start-form" class="start-form">
+            <label for="player-name">მოთამაშის სახელი</label>
+            <input id="player-name" name="player" required maxlength="40" placeholder="ჩაწერე შენი სახელი" autocomplete="nickname">
+            <button type="submit" class="primary">თამაში <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="personal"><span>პირადი რეკორდი</span><strong id="personal-best">0</strong></div>
+        </section>
+        <section id="play" class="screen play" hidden>
+          <div class="hud"><div><span>ქულა / SCORE</span><strong id="score">0</strong></div><div><span>სიცოცხლე / LIVES</span><strong id="lives" class="hearts" aria-live="polite">♥ ♥ ♥</strong></div><div><span>დონე / LEVEL</span><strong id="level">1</strong></div></div>
+          <div class="arena"><canvas id="canvas" width="760" height="480" aria-label="თამაშის სივრცე"></canvas><div id="pause-overlay" class="pause-overlay" hidden><span>PAUSED</span><h2>პაუზა</h2><button id="resume" class="primary">გაგრძელება →</button></div></div>
+          <div class="game-tools"><span id="combo">COMBO ×1</span><span id="slow-status"></span><button id="pause" class="secondary" type="button">Ⅱ პაუზა</button></div>
+          <div class="touch-controls"><button type="button" data-direction="left" aria-label="მარცხნივ">←</button><button type="button" data-direction="right" aria-label="მარჯვნივ">→</button></div>
+        </section>
+        <section id="over" class="screen over" hidden>
+          <p class="kicker">ROUND COMPLETE</p><div class="over-mark" aria-hidden="true">✦</div><h2>თამაში დასრულდა</h2><p class="intro">შენი შედეგი</p><strong id="final-score" class="final-score">0</strong><p id="record-message" class="record-message"></p>
+          <button id="restart" class="primary" type="button">თავიდან თამაში <span>→</span></button><button id="back-menu" class="secondary" type="button">მთავარი მენიუ</button>
+        </section>
+        <div class="stage-bottom"><span>MADE FOR THE LOVE OF KHINKALI</span><span>✦</span></div>
+      </section>
+      <aside class="sidebar">
+        <section class="info-panel"><p class="kicker">FIELD GUIDE / 01</p><h2>თამაშის წესები</h2>
+          <div class="rule"><span class="item-icon normal">ხ</span><div><strong>ხინკალი</strong><small>დაიჭირე</small></div><b>+10</b></div>
+          <div class="rule"><span class="item-icon gold">✦</span><div><strong>ოქროს ხინკალი</strong><small>იშვიათი და სწრაფი</small></div><b class="gold-text">+50</b></div>
+          <div class="rule"><span class="item-icon pepper">🌶</span><div><strong>ცხარე წიწაკა</strong><small>თავი აარიდე</small></div><b class="red-text">−1 ♥</b></div>
+          <div class="rule"><span class="item-icon herb">❋</span><div><strong>ტარხუნა</strong><small>ანელებს ვარდნას</small></div><b>5s</b></div>
+          <p class="note">ყოველ 200 ქულაზე დონე იზრდება. სამი სიცოცხლე გაქვს.</p>
+        </section>
+        <section class="info-panel controls"><p class="kicker">CONTROLS / 02</p><h2>მართვა</h2><div class="key-row"><span><kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></span><small>მოძრაობა</small></div><div class="key-row"><span><kbd>P</kbd> / <kbd>Esc</kbd></span><small>პაუზა</small></div><p class="note">ყოველ მესამე ზედიზედ დაჭერაზე კომბო იზრდება (მაქს. ×3).</p></section>
+      </aside>
+    </div>
+    <footer><span>KHINKALI STORM • DEVOPS EDITION</span><span>HTML / CSS / JS</span></footer>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
