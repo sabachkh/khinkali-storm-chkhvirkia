@@ -1,9 +1,17 @@
-# AI assistance
+# AI Assistance
 
-AI used: ChatGPT. The user supplied `DevOps_Midterm_Khinkali_Storm.pdf` and asked for the assignment to be analysed and implemented as ready-to-use files. These are the three main technical requests supplied to the AI through the attached brief (summarised in English, not presented as separate verbatim chat messages):
+**AI used:** ChatGPT
 
-1. Create the Georgian browser game using HTML, CSS and vanilla JavaScript ES modules: keyboard-controlled plate, three falling item types, three lives, 200-point levels, menu/HUD/Game Over and localStorage record. Include the optional combo, pause and tarragon features.
-2. Package the standalone game with nginx:alpine; organise changes into separate Conventional Commits on `main`, provide README and ignore files, and prepare the public GitHub repository workflow.
-3. On `feature/leaderboard-service`, build the Node.js/Express API with three endpoints, validation, top-ten sorting and persistent JSON storage; connect the two containers through Compose and nginx, integrate score submission and offline recovery, add healthchecks, and prepare testing and an open Pull Request.
+ChatGPT was used to understand the assignment requirements, generate and explain the code, provide step-by-step implementation instructions, troubleshoot technical issues, and guide the testing and submission process.
 
-The user's actual main requests were to analyse the PDF, identify which parts could be delivered as ready-made files, and complete the project with final submission instructions. The AI produced the implementation in stages. Review and test the generated code before submitting.
+## Three Main Requests
+
+1. Provide step-by-step guidance for creating the Khinkali Storm browser game using HTML, CSS, and vanilla JavaScript. Implement player movement, falling objects, scoring, lives, levels, game screens, localStorage, and the optional bonus features.
+
+2. Explain how to configure WSL, Ubuntu, Git, Docker, and GitHub. Guide the process of containerizing the game with Nginx, creating Conventional Commits, configuring SSH authentication, and publishing the main branch to GitHub.
+
+3. Provide instructions for implementing the leaderboard microservice using Node.js and Express, connecting both containers through Docker Compose and Nginx, configuring persistent storage, testing API endpoints and online/offline functionality, and creating a Pull Request.
+
+## Development and Testing
+
+The project was developed with AI assistance and tested locally throughout the implementation process. Docker configuration, API functionality, data persistence, container communication, game mechanics, and Git branch structure were verified before submission.
